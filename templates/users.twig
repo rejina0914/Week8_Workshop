@@ -1,0 +1,14 @@
+<!DOCTYPE html>
+<html>
+<body>
+
+{% for user in users %}
+    <h1>Welcome {{ user.name }}</h1>
+
+    {% if user.role == 'admin' %}
+        <button>Delete</button>
+    {% endif %}
+{% endfor %}
+
+</body>
+</html>
